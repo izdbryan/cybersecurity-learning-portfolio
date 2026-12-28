@@ -3,7 +3,7 @@ Welcome to my Cybersecurity Learning Portfolio.
 
 My name is Eze Mathew Emeodilichukwu, and I am an aspiring cybersecurity professional committed to developing strong technical foundations, practical security skills, and professional expertise in information security.
 
-About Me
+<h2>About Me<h2>
 
 I am currently building my knowledge and practical experience in cybersecurity through structured learning, technical research, hands-on exercises, and independent projects.
 
