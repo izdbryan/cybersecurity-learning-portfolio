@@ -3,13 +3,13 @@ Welcome to my Cybersecurity Learning Portfolio.
 
 My name is Eze Mathew Emeodilichukwu, and I am an aspiring cybersecurity professional committed to developing strong technical foundations, practical security skills, and professional expertise in information security.
 
-<h2>About Me<h2>
+# About Me
 
 I am currently building my knowledge and practical experience in cybersecurity through structured learning, technical research, hands-on exercises, and independent projects.
 
 My goal is to develop the technical competence required to contribute effectively to the cybersecurity industry.
 
-Areas of Learning
+# Areas of Learning
 
 • Cybersecurity Fundamentals
 • Computer Networking
@@ -22,7 +22,7 @@ Areas of Learning
 • Digital Forensics
 • Incident Response
 
-Tools and Technologies
+# Tools and Technologies
 
 • Kali Linux
 • Linux Command Line
@@ -31,9 +31,9 @@ Tools and Technologies
 • Git and GitHub
 • Python
 
-This list will expand as I gain practical experience.
+# This list will expand as I gain practical experience.
 
-Portfolio Contents
+# Portfolio Contents
 
 This repository documents my:
 
@@ -43,11 +43,11 @@ This repository documents my:
 • Personal projects.
 • Research and security investigations.
 
-Professional Objective
+# Professional Objective
 
 To continuously develop my technical knowledge, strengthen my problem-solving abilities, and build the practical experience necessary for a career in cybersecurity.
 
-Current Status
+# Current Status
 
 Currently learning, practising, documenting, and building towards professional competence in cybersecurity.
 
