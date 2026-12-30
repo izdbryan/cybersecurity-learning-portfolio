@@ -1,149 +1,141 @@
-# 🐧 Linux & Kali Linux Documentation
+# 🐧 Linux and Kali Linux
 
 Welcome to my Linux and Kali Linux documentation.
 
-This section documents my learning journey in Linux administration, command-line operations, system management, and the use of Kali Linux within cybersecurity.
+This section documents my learning journey in Linux administration, command-line operations, system management, and the use of Kali Linux in cybersecurity.
 
 ---
 
 ## 🎯 Learning Objectives
 
+My objectives are to:
+
 - Understand Linux operating systems.
+
+- Develop command-line proficiency.
 
 - Navigate the Linux filesystem.
 
-- Execute essential Linux commands.
-
 - Manage files and directories.
 
-- Understand Linux file permissions.
+- Understand Linux permissions.
 
 - Learn package management.
 
-- Understand users and groups.
+- Understand Linux users and groups.
 
-- Develop basic Linux security knowledge.
+- Develop basic Linux security skills.
 
 ---
 
-## 💻 Linux Commands
+## 💻 Technologies and Environment
 
-| Command | Description |
-
+| Technology | Purpose |
 |---|---|
+| Linux | Operating system fundamentals |
+| Kali Linux | Cybersecurity learning environment |
+| Terminal | Command-line interaction |
+| APT | Package management |
+| Bash | Command-line shell |
 
+---
+
+## 📚 Linux Commands
+
+The following commands are part of my foundational Linux studies.
+
+| Command | Function |
+|---|---|
 | `pwd` | Displays the current working directory. |
-
 | `ls` | Lists files and directories. |
-
 | `cd` | Changes the current directory. |
-
 | `mkdir` | Creates a new directory. |
-
 | `touch` | Creates an empty file. |
-
 | `cat` | Displays file contents. |
-
 | `clear` | Clears the terminal screen. |
-
 | `whoami` | Displays the current username. |
-
 | `sudo` | Executes commands with elevated privileges when permitted. |
-
 | `apt update` | Refreshes available package information. |
 
-| `apt upgrade` | Upgrades installed packages. |
-
-| `man` | Displays the manual page for a command. |
-
 ---
 
-## 🛠️ Tools & Technologies
+## 🔬 Practical Learning Areas
 
-- Kali Linux
+### 1. Filesystem Navigation
 
-- Linux Terminal
+- Understanding Linux directories.
 
-- Bash Shell
+- Navigating between directories.
 
-- APT Package Manager
+- Locating files and folders.
 
-- Git
+### 2. File Management
 
-- GitHub
+- Creating files.
 
----
+- Copying files.
 
-## 📚 Topics Being Studied
+- Moving files.
 
-1. Introduction to Linux
+- Renaming files.
 
-2. Linux Filesystem Structure
+- Removing files and directories.
 
-3. Basic Linux Commands
+### 3. User and Permission Management
 
-4. File and Directory Management
+- Understanding Linux users.
 
-5. Linux File Permissions
+- Working with groups.
 
-6. User and Group Management
+- Understanding file permissions.
 
-7. Package Management
+- Learning ownership management.
 
-8. Linux Networking
+### 4. Package Management
 
-9. Linux System Administration
+- Understanding APT.
 
-10. Linux Security Fundamentals
+- Updating package lists.
+
+- Installing software.
+
+- Removing packages.
+
+### 5. Linux Security
+
+- Understanding root privileges.
+
+- Practising safe command execution.
+
+- Learning basic system security principles.
 
 ---
 
 ## 🧪 Practical Exercises
 
-This section will contain:
+This section will contain documented exercises and hands-on activities as I progress.
 
-- Command-line exercises.
-
-- Linux administration practices.
-
-- Filesystem navigation exercises.
-
-- Permission management exercises.
-
-- Package installation and updates.
-
-- Basic troubleshooting activities.
+| Exercise | Status |
+|---|---|
+| Basic terminal navigation | In Progress |
+| File and directory management | Pending |
+| Linux permissions | Pending |
+| User management | Pending |
+| Package management | Pending |
+| Basic Linux security | Pending |
 
 ---
 
 ## 📈 Learning Progress
 
-**Current Status:** Building foundational Linux and Kali Linux skills.
-
-| Skill | Status |
-
-|---|---|
-
-| Linux Fundamentals | In Progress |
-
-| Terminal Navigation | In Progress |
-
-| File Management | In Progress |
-
-| User Management | Planned |
-
-| File Permissions | Planned |
-
-| Linux Networking | Planned |
-
-| System Administration | Planned |
+I am continuously developing my Linux knowledge through structured learning, practical exercises, independent research, and technical documentation.
 
 ---
 
 ## 🎯 Objective
 
-To develop a strong understanding of Linux systems and acquire practical command-line and system administration skills that support my long-term cybersecurity career.
+To develop a strong foundation in Linux administration and command-line operations as part of my journey towards becoming a competent cybersecurity professional.
 
 ---
 
-**Learning. Practising. Documenting. Securing.** 🔐
+**Learning | Practising | Documenting | Improving** 🔐
