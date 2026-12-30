@@ -48,7 +48,7 @@ This documentation records commands executed, observations, screenshots, challen
 
 ### 1. Filesystem Navigation
 
-![pwd command](images/pwd.png)
+![pwd command](images/IMG_7818.jpeg)
 
 ![ls -la command](images/ls-la.png)
 
